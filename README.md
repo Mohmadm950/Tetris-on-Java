@@ -32,5 +32,5 @@ A classic **Tetris** game fully implemented in **Java**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Mohmadm950/tetris-java.git
-   cd tetris-java
+   git clone https://github.com/Mohmadm950/Tetris-on-Java.git
+   cd tetris-on-java
