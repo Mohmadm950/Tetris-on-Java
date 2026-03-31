@@ -11,7 +11,6 @@ A classic **Tetris** game fully implemented in **Java**.
 - Increasing speed as levels progress
 - Scoring system (Single, Double, Triple, Tetris)
 - Next piece preview
-- Pause functionality
 - Game Over screen with high score display
 - Clean graphical interface using **Swing**
 - Responsive keyboard controls
