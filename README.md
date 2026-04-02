@@ -22,6 +22,8 @@ A classic **Tetris** game fully implemented in **Java**.
 - No external libraries (pure Java)
 
 ## 🚀 Installation & Running
+- to run put the code in a compiler and execute
+- have fun playing or modifying the game
 
 ### Prerequisites
 - [Java JDK 17+](https://adoptium.net/) installed
